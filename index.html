@@ -51,17 +51,10 @@ header:after{content:"";position:absolute;left:0;bottom:-1px;width:23%;height:2p
 .product-image.has-render,.product-image.has-model{background-image:none!important;mix-blend-mode:normal}
 .fixed-model{opacity:0;--poster-color:transparent;background:transparent}
 .product-image.has-model .fixed-model{opacity:1}.product-image.has-model .custom-render{opacity:0}
-
-/* Original MENOCLONE parent-brand wordmark. The viewport hides the unused
-   padding in the supplied artwork without changing the artwork itself. */
-.brand .parent-logo{display:block;position:relative;overflow:hidden;width:140px;height:31px;margin:2px 0 0;line-height:0;letter-spacing:0}
-.parent-logo img{position:absolute;width:100%;height:auto;max-width:none;left:0;top:50%;transform:translateY(-50%);display:block}
-@media(max-width:740px){.brand .parent-logo{width:102px;height:24px;margin-top:1px}}
-@media(max-width:370px){.brand .parent-logo{width:92px;height:22px}}
 </style>
 </head>
 <body>
-<header><div class="brand"><i aria-hidden="true" class="brand-mark">D7</i><div class="brand-type">DigiThrift<strong>7</strong><span class="parent-logo"><img src="assets/menoclone-wordmark.webp" alt="MENOCLONE"></span></div></div><nav class="nav" aria-label="Wardrobe navigation"><button id="browseTab" class="active">Closet</button><button id="savedTab">Favorites</button><button id="picksTab">My picks <span id="pickCount">0</span></button></nav><div class="header-actions"><button id="fullscreen" class="iconbtn" title="Fullscreen" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M21 15v6h-6M3 15v6h6"/></svg></button></div></header>
+<header><div class="brand"><i aria-hidden="true" class="brand-mark">D7</i><div class="brand-type">DigiThrift<strong>7</strong><span>MENOCLONE WARDROBE</span></div></div><nav class="nav" aria-label="Wardrobe navigation"><button id="browseTab" class="active">Closet</button><button id="savedTab">Favorites</button><button id="picksTab">My picks <span id="pickCount">0</span></button></nav><div class="header-actions"><button id="fullscreen" class="iconbtn" title="Fullscreen" aria-label="Toggle fullscreen"><svg viewBox="0 0 24 24"><path d="M9 3H3v6M15 3h6v6M21 15v6h-6M3 15v6h6"/></svg></button></div></header>
 <main class="shell"><div class="intro"><h1 id="pageTitle">Digital wardrobe.</h1><p id="countText">6 pieces available</p></div><div id="filters" class="filters" aria-label="Filter clothing"></div>
 <div id="mainView" class="main">
 <section class="closet" aria-label="Interactive closet display"><div class="alcove"><div class="lighting"></div><div class="rail"></div><div id="garmentStage" class="garment-stage"></div><button class="step prev" id="prev" aria-label="Previous item"><svg viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg></button><button class="step next" id="next" aria-label="Next item"><svg viewBox="0 0 24 24"><path d="m10 6 6 6-6 6"/></svg></button></div><div class="shelf"></div><div class="closet-footer"><b>FRONT VIEW</b><div id="dots" class="dots"></div><span id="counter">01 / 06</span></div></section>
